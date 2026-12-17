@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://cbscode.com/security/disclosure/
+    about: Never in a public issue. Write to security@cbscode.com.
+  - name: Account, plan or billing
+    url: https://cbscode.com/contact/
+    about: Questions about your organization go to support@cbscode.com.
+  - name: Documentation
+    url: https://cbscode.com/docs/
+    about: Install, configuration, command line and troubleshooting.

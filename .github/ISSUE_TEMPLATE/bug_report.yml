@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in the agent, its installer or an update does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post secrets, tokens, enrollment codes or private host names. Security problems go to security@cbscode.com, never here.
+  - type: input
+    id: version
+    attributes:
+      label: Agent version
+      description: The output of `cbscode-agent --version`, or the release you tried to install.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and processor
+      description: For example "Ubuntu 24.04, x86_64", and whether you use systemd or Docker mode.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor output and log
+      description: "`cbscode-agent doctor --json` and the end of `cbscode-agent logs`. Both are masked, but read them before you paste."
+      render: text

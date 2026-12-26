@@ -1,11 +1,11 @@
-name: Bug report
-description: Something in the agent, its installer or an update does not work as documented.
+name: Problem report
+description: Something in the agent, its installer, or an update doesn't work as the documentation says.
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Do not post secrets, tokens, enrollment codes or private host names. Security problems go to security@cbscode.com, never here.
+        Issues are public. Don't post keys, tokens, passwords, one-time keys, or private host names. Security issues go to security@cbscode.com, never here.
   - type: input
     id: version
     attributes:
@@ -17,7 +17,7 @@ body:
     id: system
     attributes:
       label: Operating system and processor
-      description: For example "Ubuntu 24.04, x86_64", and whether you use systemd or Docker mode.
+      description: For example "Ubuntu 24.04, x86_64", and whether the agent runs with systemd or in Docker mode.
     validations:
       required: true
   - type: textarea
@@ -31,5 +31,5 @@ body:
     id: doctor
     attributes:
       label: Doctor output and log
-      description: "`cbscode-agent doctor --json` and the end of `cbscode-agent logs`. Both are masked, but read them before you paste."
+      description: "The output of `sudo cbscode-agent doctor --json` and the end of `cbscode-agent logs`. Both are masked, but read them before you paste them."
       render: text

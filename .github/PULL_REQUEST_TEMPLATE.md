@@ -1,19 +1,5 @@
-## What this changes
-
-<!-- One change per pull request. What does it do, and why is it needed? Link the issue if there is one. -->
-
-## How it was tested
-
-<!-- The test that fails without this change, and how you ran it. -->
-
-## Security impact
-
-<!-- Does this touch what runs as root, the policy, the vault, masking, the firewall, enrollment or release
-verification? If yes, say exactly what changes for a machine's security. If no, write "none". -->
-
-## Checklist
-
-- [ ] A test that fails without this change
-- [ ] User-visible text in English and Turkish
-- [ ] No secrets, tokens or private host names in code, tests, logs or this description
-- [ ] I agree that this contribution is licensed under the Apache License, Version 2.0
+<!--
+This repository doesn't hold source code, so we can't take pull requests here.
+Please open an issue instead, for a problem, an idea, or a mistake on one of these pages.
+Security issues go to security@cbscode.com, never into a public issue or pull request.
+-->

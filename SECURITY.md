@@ -1,33 +1,23 @@
-# Security policy
+# Report a security issue
 
-## Reporting a vulnerability
+Write to **security@cbscode.com**, in English or Turkish. Please don't open a public issue, discussion, or pull request for a vulnerability.
 
-Write to **security@cbscode.com**. Please do not open a public issue, discussion or pull request for a vulnerability.
+Tell us:
 
-How reports are handled (what is in scope, what to send, what we ask of you and what you can expect from us) is on the
-[responsible disclosure page](https://cbscode.com/security/disclosure/). There is no paid bug bounty. The contact is also published at
-[cbscode.com/.well-known/security.txt](https://cbscode.com/.well-known/security.txt). Reports in English or Turkish are welcome.
+- what's affected (the agent, an app, the installer, an update, the engine, or the panel) and its version: the output of `cbscode-agent --version`
+- the steps to reproduce it, and what an attacker could do with it
+- whether you've told anyone else
 
-Please include:
+Never include real keys, one-time keys, or other people's data.
 
-- what is affected (the agent, its installer, an update, the engine, the panel) and its version
-  (`cbscode-agent --version` on a Linux machine);
-- the steps to reproduce, and what an attacker gains;
-- whether you have shared the issue with anyone else.
+The [responsible disclosure page](https://cbscode.com/security/disclosure/) says what's in scope, what we ask of you, and what you can expect from us. We don't have a paid bug bounty. Our contact is also published at [cbscode.com/.well-known/security.txt](https://cbscode.com/.well-known/security.txt).
 
-Never include real secrets, enrollment tokens or other people's data in a report.
+This page is for the CBSCode agent for Linux. Problems in CBSCode's hosted service (cbscode.com, app.cbscode.com, and our other hosts) go to the same address.
 
-## Scope
+## Which versions get fixes
 
-This repository is for the CBSCode agent for Linux. Vulnerabilities in CBSCode's hosted service (cbscode.com, app.cbscode.com and the
-other cbscode.com hosts) are reported to the same address.
+Only the newest release. The agent installs it by itself, unless you turned updates off. A security release also replaces a version you pinned, once its deadline has passed.
 
-## Supported versions
+## How CBSCode protects your machine
 
-Only the newest release of a channel receives fixes. A security release reaches every machine that takes updates, and
-overrides a pinned version once its deadline has passed.
-
-## What the product promises, and where it stops
-
-How the agent protects your machine, your secrets and your approvals, and the limits of each protection, are described
-plainly at [cbscode.com/security](https://cbscode.com/security/).
+What protects your machine, your secrets, and your approvals, and where each protection ends, is on [Security & data](https://cbscode.com/security/).

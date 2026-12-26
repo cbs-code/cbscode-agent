@@ -1,7 +1,9 @@
 CBSCode agent
-Copyright 2026 CBSCode
+© 2026 CBSAlgo Inc. All rights reserved.
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+The agent includes third-party software, which is licensed under its own licenses. The list, with the text of each
+license, comes with the agent:
 
-Third-party software that a release of this product includes, with its license, will be
-listed in this file when the source code is published.
+  /opt/cbscode/agent/current/app/THIRD-PARTY-NOTICES.txt
+
+Programs from Debian packages have their notices in the engine's image, under /usr/share/doc/<package>/copyright.

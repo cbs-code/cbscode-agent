@@ -92,4 +92,4 @@ Write to **security@cbscode.com**, never in a public issue. [SECURITY.md](SECURI
 
 ## License
 
-© 2026 CBSAlgo Inc. All rights reserved. Use is subject to CBSCode's [Terms of Service](https://cbscode.com/terms/). The agent includes third-party software under its own licenses: see [NOTICE](NOTICE).
+© 2027 CBSAlgo Inc. All rights reserved. Use is subject to CBSCode's [Terms of Service](https://cbscode.com/terms/). The agent includes third-party software under its own licenses: see [NOTICE](NOTICE).

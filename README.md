@@ -55,11 +55,17 @@ The installer brings what's missing: Docker, git, and nftables. The details, suc
 
 ## Install
 
-1. In the panel, open **Settings › Machines** and select **Add a machine**. Choose **Linux computer or server**, then **Show install command**.
-2. Copy the command and run it on your machine as a user who can use `sudo`.
-3. The panel shows the machine's checks as they come in. If one fails, it tells you what to fix.
+1. In the panel, open **Settings › Machines** and go to **Add your own computer or server**. Choose **Linux**.
+2. Open a terminal on the machine you want to add, as root or as a user who can use `sudo`. Copy the line from the panel, paste it, and press Enter.
+3. The page continues automatically when your machine connects, and shows its checks. If one fails, it tells you what to fix.
 
-The command contains a one-time key for your organization, so copy it from the panel and don't share it. It downloads the install script of one exact release, checks its SHA-256, and runs it only if it matches. The script then checks the release's signatures before it unpacks anything. [Verify the install script](https://cbscode.com/docs/install-checksum/) lists the checksums and explains each part of the command.
+The line downloads the newest install script and runs it:
+
+```sh
+curl -fsSL https://get.cbscode.com | sudo sh
+```
+
+In the panel, it also contains a one-time key for your organization, so copy it from there and don't share it. The script carries our release root key and checks the signature of everything it downloads before it unpacks or runs anything. If you'd like to compare the script with its published SHA-256 first, see [Verify the install script](https://cbscode.com/docs/install-checksum/).
 
 To run the agent in containers, see [Docker mode](https://cbscode.com/docs/docker/).
 
